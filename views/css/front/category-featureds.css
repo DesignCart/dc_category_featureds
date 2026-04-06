@@ -1,0 +1,38 @@
+/*
+ * Siatka: .row + .g-4 z Bootstrap 5 — odstępy przez padding kolumn (--bs-gutter-*), nie przez gap na flexie.
+ * Użycie gap + szerokości col-md-% daje 50%+50%+gap > 100% i psuje układ.
+ * Nie nadpisuj marginesów .row (stare -15px psuje gutter względem motywu).
+ */
+.dc-category-featureds {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.dc-category-featureds .dc-featureds-intro-title {
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.dc-category-featureds .dc-featureds-intro-description {
+  margin-bottom: 1.75rem;
+  line-height: 1.55;
+  max-width: 58rem;
+}
+
+.dc-category-featureds .dc-featured-box.w-100 {
+  width: 100%;
+}
+
+.dc-category-featureds .dc-featured-content {
+  min-height: 0;
+  line-height: 1.55;
+}
+
+.dc-category-featureds .dc-featured-content p:last-child {
+  margin-bottom: 0;
+}
+
+.dc-category-featureds .dc-featured-box-head {
+  min-width: 0;
+}

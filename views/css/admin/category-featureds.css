@@ -1,0 +1,134 @@
+.dc-category-featureds-payload {
+  display: none !important;
+}
+
+.dc-category-featureds-outer-tabs .nav-link {
+  cursor: pointer;
+}
+
+.dc-outer-tab-panel {
+  display: none;
+}
+
+.dc-outer-tab-panel.active {
+  display: block;
+}
+
+.dc-featureds-inner-tabs .nav-link {
+  cursor: pointer;
+}
+
+.dc-featureds-tab-content .dc-tab-panel {
+  display: none;
+}
+
+.dc-featureds-tab-content .dc-tab-panel.active {
+  display: block;
+}
+
+.dc-featureds-appearance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.dc-featureds-pane {
+  border: 1px solid #dfe3e8;
+  border-radius: 8px;
+  padding: 14px;
+  background: #fff;
+}
+
+.dc-featureds-typography-group {
+  border: 1px solid #edf0f2;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.dc-featureds-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+}
+
+.dc-featureds-item-head strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dc-featureds-item-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dc-featureds-toggle-btn,
+.dc-featureds-remove-btn {
+  width: 28px;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #d5dbe1;
+  background: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dc-featureds-toggle-btn:focus,
+.dc-featureds-remove-btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.dc-featureds-chevron {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #3b3f45;
+  border-bottom: 2px solid #3b3f45;
+  transform: rotate(45deg);
+  margin-top: -2px;
+  transition: transform 0.2s ease;
+}
+
+.dc-featureds-item.is-expanded .dc-featureds-chevron {
+  transform: rotate(-135deg);
+  margin-top: 2px;
+}
+
+.dc-featureds-remove-btn {
+  color: #e03e4f;
+  font-size: 14px;
+}
+
+.dc-featureds-item-body {
+  display: none;
+}
+
+.dc-featureds-item.is-expanded .dc-featureds-item-body {
+  display: block;
+  border-top: 1px solid #edf0f2;
+}
+
+.dc-featureds-item {
+  cursor: grab;
+}
+
+.dc-featureds-item.is-dragging {
+  opacity: 0.55;
+}
+
+.dc-featureds-item.is-drop-target {
+  border-color: #25b9d7;
+  box-shadow: 0 0 0 1px #25b9d7 inset;
+}
+
+.dc-color {
+  min-height: 38px;
+  padding: 4px;
+}
